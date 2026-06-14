@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>👽 Historias Extraterrestres</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ====== STARFIELD BACKGROUND ====== -->
+  <canvas id="starsCanvas"></canvas>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <span class="logo">👽 EXTRATERRESTRES</span>
+      <span class="nav-badge" id="navBadge">30 CASOS</span>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-tag">👽 CASOS REALES · HISTORIAS IMPACTANTES</div>
+      <h1 class="hero-title">
+        <span class="line-top">NO ESTAMOS</span>
+        <span class="line-bottom glitch-ufo" data-text="SOLOS">SOLOS</span>
+      </h1>
+      <p class="hero-sub">
+        30 de los casos ovni más documentados, misteriosos y alucinantes de la historia.<br/>
+        Desde Roswell hasta el Pentágono. Juzga tú mismo.
+      </p>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">🌌 Todas</button>
+        <button class="filter-btn" data-filter="usa">🇺🇸 EE.UU.</button>
+        <button class="filter-btn" data-filter="europe">🇪🇺 Europa</button>
+        <button class="filter-btn" data-filter="latam">🌎 Latinoamérica</button>
+        <button class="filter-btn" data-filter="other">🌍 Resto</button>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>DESCUBRE</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </header>
+
+  <!-- ====== GRID ====== -->
+  <section class="stories-section" id="stories">
+    <div class="section-header">
+      <span class="section-tag">// 30 CASOS CLASIFICADOS</span>
+      <p class="section-desc">Haz clic en cualquier caso para leer la historia completa.</p>
+    </div>
+    <div class="stories-grid" id="storiesGrid">
+      <!-- JS generates cards -->
+    </div>
+  </section>
+
+  <!-- ====== MODAL ====== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-inner">
+        <div class="modal-badge">
+          <span class="modal-year" id="modalYear"></span>
+          <span class="modal-location" id="modalLocation"></span>
+        </div>
+        <span class="modal-icon" id="modalIcon">🛸</span>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <div class="modal-subtitle" id="modalSubtitle"></div>
+        <div class="modal-story" id="modalStory"></div>
+        <div class="modal-box evidence-box">
+          <span class="box-label">📋 EVIDENCIA</span>
+          <p id="modalEvidence"></p>
+        </div>
+        <div class="modal-box witness-box">
+          <span class="box-label">👁️ TESTIGOS</span>
+          <p id="modalWitness"></p>
+        </div>
+        <div class="modal-cred">
+          <span class="box-label">📊 CREDIBILIDAD</span>
+          <span id="modalCred"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== EASTER EGG ====== -->
+  <div class="easter-dot" id="easterDot">🛸</div>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <p>👽 30 historias que te harán mirar al cielo.</p>
+    <p class="footer-small">"La verdad está ahí fuera." — The X-Files</p>
+  </footer>
+
+  <script src="stories.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
